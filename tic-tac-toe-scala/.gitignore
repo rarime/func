@@ -1,0 +1,76 @@
+# Scala/SBT
+target/
+lib_managed/
+project/target/
+project/project/
+*.class
+*.jar
+*.war
+*.log
+logs/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+*~
+.DS_Store?
+
+# Docker
+.dockerenv
+
+# Temporary files
+/tmp/
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*:*
+*?
+.git*
+!/.gitignore
+
+# Project specific
+*.tmp
+*.temp
+.vs~
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+!/.gitignore
+
+# sbt
+lib_managed/
+project/boot/
+src_managed/
+.cache/
+~/.sbt/
+~/.ivy2/
+~/.coursier/
+
+# Compiled class files
+*.class
+*.o
+*.so
+
+# Log files
+*.log
+logs/
+
+# Local configuration
+local.conf
